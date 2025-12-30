@@ -1,0 +1,551 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: arial,sans-serif;
+    background-color:#181818;
+    color: white;  
+}
+
+.navbar
+{
+    margin: 15px;
+    padding: 20px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    position: sticky;
+    top: 0;
+    z-index: 1000; 
+}
+.logo
+{
+    font-weight: bold;
+    font-size: 40px;
+    color: white;
+}
+.links
+{
+     display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.links a 
+{
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 20px;
+    color: white;
+    
+}
+.links a:hover
+{
+    color: rgb(240, 42, 42);
+    transition: 0.5s;
+    font-size: 20px;
+    text-decoration: underline;
+    
+}
+.hero {
+  min-height: calc(100vh - 15px);
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  overflow: hidden;
+   display: flex;
+  gap: 40px;
+}
+
+  
+.hero-left h1
+{
+    font-size: 60px;
+    margin-left: 440px;
+}
+.hero-left h2
+{
+    font-size: 60px;
+     margin-left: 440px;
+}
+.hero-left span
+{
+    color:  rgb(240, 42, 42);;
+    
+}
+.hero-left h3
+{
+    font-size: 40px;
+    margin: 10px 0;
+     margin-left: 440px;
+}
+.hero-left button
+{
+    margin-top: 20px;
+    padding: 12px 30px;
+    background-color:   rgb(240, 42, 42);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+     margin-left: 440px;
+}
+.hero-left button:hover
+{
+    font-size: 25px;
+    color: rgb(240, 42, 42);
+    background-color: white;
+
+}
+.hero-right {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.img-box 
+{
+    
+    width: 280px;     
+    height: 360px;    
+    border-radius: 22px;
+    overflow: hidden;
+    margin-right: 200px;
+    border: 3px solid rgb(240, 42, 42);
+}
+.img-box img 
+{
+    width: 100%;
+    height: 150%;
+    object-fit: cover; 
+}
+.about  
+{
+    min-height: 100vh;
+    padding: 80px;
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+.about-left img
+{
+    width: 320px;
+    border-radius: 25px;
+    margin-left: 250px;
+    border: 2px solid rgb(240, 42, 42);;
+}
+.about-right h2 
+{
+    font-size: 45px;
+    margin-bottom: 20px;
+     color: rgb(240, 42, 42);
+     margin-left: 150px;
+}
+.about-right p
+{
+    font-size: 20px;
+    line-height: 1.4;
+    margin-left: 150px;
+    opacity: 0.85;
+}
+.about-info
+{
+    display: flex;
+    margin-top: 30px;
+    gap: 40px;
+    margin-left: 150px;
+}
+.about-info h3
+{
+         color: rgb(240, 42, 42);
+         font-size: 32px;
+}
+.services
+{
+    
+    padding: 80px 10%;
+
+}
+.section-title
+{
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 25px;
+    margin-top: 100px;
+   
+}
+.section-title span
+{
+     color: rgb(240, 42,42);
+}
+.service-container
+{
+    display: grid;
+     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+     gap: 30px;
+    
+}
+.service-box
+{
+    
+    padding: 40px 25px;
+    text-align: center;
+    border: 20px;
+    border: 3px solid transparent;
+    transition: 0.4s;
+}
+.service-box i
+{
+    
+    font-size: 40px;
+       color: rgb(240, 42,42);
+       margin-bottom: 20px;
+}
+.service-box h3
+{
+    font-size: 22px;
+    color: #ccc;
+    line-height: 1.9;
+    letter-spacing: 1px;
+
+}
+.service-box p 
+{
+  font-size: 17px;
+  color: #ccc;
+  line-height: 1.6;
+}
+.service-box:hover 
+{
+  transform: translateY(-10px);
+  border-color: rgb(240, 42,42);
+}
+.skills-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.skill-box h3 {
+  margin-bottom: 8px;
+  color: #fff;
+  font-size: 16px;
+}
+
+.skill-bar {
+  width: 100%;
+  height: 25px;
+  background-color: #222;
+  border-radius: 12px;
+  overflow: hidden;
+  position: relative;
+}
+
+.fill {
+  display: block;
+  height: 100%;
+  width: 0;
+  line-height: 25px;
+  text-align: right;
+  padding-right: 10px;
+  color: #fff;
+  font-weight: bold;
+  border-radius: 12px;
+
+
+  animation: fillBar 1s ease forwards;
+}
+
+.html-fill { width: 90%; background-color: #b76550; animation-delay: 0.2s; }
+.css-fill { width: 85%; background-color: #4f5e9c; animation-delay: 0.4s; }
+.js-fill { width: 75%; background-color: #948d5a; color: #000; animation-delay: 0.6s; }
+.bootstrap-fill { width: 80%; background-color: #563d7c; animation-delay: 0.8s; }
+.react-fill { width: 70%; background-color: #61dbfb; color: #000; animation-delay: 1s; }
+
+
+@keyframes fillBar {
+  from { width: 0; }
+  to { width: inherit; }
+}
+
+.projects {
+  padding: 50px 10%;
+  color: #fff;
+}
+
+.projects-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.project-box 
+{
+  border-radius: 10px;
+  overflow: hidden;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-box img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  display: block;
+}
+
+.project-box h3 {
+  margin: 15px 0;
+  font-size: 18px;
+  color: #fff;
+}
+
+
+.project-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(255, 76, 76, 0.4);
+}
+
+
+@media (max-width: 768px) {
+  .projects-container {
+    grid-template-columns: 1fr; 
+  }
+  .project-box img {
+    height: 200px;
+  }
+}
+
+
+.contact {
+  padding: 80px 10%;
+  color: #fff;
+}
+.contact-container
+ {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 50px;
+}
+
+.contact-info h3,
+.contact-form h3
+ {
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.contact-info p 
+{
+  color: #ccc;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.info-box 
+{
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.info-box i 
+{
+  font-size: 22px;
+  color: rgb(240, 42,42);
+  margin-right: 15px;
+}
+
+.info-box h4 
+{
+  font-size: 16px;
+}
+
+.info-box span 
+{
+  color: #ccc;
+  font-size: 14px;
+}
+
+.social-links 
+{
+  margin-top: 30px;
+}
+
+.social-links a 
+{
+  display: inline-block;
+  margin-right: 15px;
+  font-size: 22px;
+  color: #fff;
+  transition: 0.3s;
+}
+
+.social-links a:hover
+ {
+  color:  rgb(240, 42,42);
+}
+
+.contact-form form input,
+.contact-form form textarea 
+{
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 15px;
+  background: #111;
+  border: 1px solid #333;
+  color: #fff;
+  border-radius: 8px;
+  outline: none;
+}
+
+.contact-form form textarea 
+{
+  resize: none;
+  height: 140px;
+}
+
+.contact-form button 
+{
+  width: 100%;
+  padding: 14px;
+  background:  rgb(240, 42,42);
+  border: none;
+  color: #fff;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-form button:hover 
+{
+  background: darkred;
+}
+
+.footer
+ {
+
+  color: #fff;
+  padding: 60px 10% 20px;
+}
+
+.footer-container
+ {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 40px;
+}
+
+.footer-box h3 
+{
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.footer-box h4 
+{
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.footer-box p
+{
+  color: #ccc;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.footer-box ul 
+{
+  list-style: none;
+}
+
+.footer-box ul li
+ {
+  margin-bottom: 10px;
+  font-size: 14px;
+  color: #ccc;
+}
+
+.footer-box ul li a 
+{
+  color: #ccc;
+  transition: 0.3s;
+}
+
+.footer-box ul li a:hover 
+{
+  color: rgb(240, 42,42);
+  padding-left: 5px;
+}
+.footer-form 
+{
+  margin-top: 15px;
+}
+
+.footer-form input 
+{
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 10
+}
+@keyframes appear
+{
+    from{
+        opacity: 0;
+        scale: 0.5;
+    }
+
+    to{
+        opacity: 1;
+        scale: 1;
+    }    
+}
+.hero{
+    animation: appear linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 40%;
+
+}
+.about{
+    animation: appear linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 40%;
+
+}
+.services
+{
+    animation: appear linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 20%;
+
+}
+.skills
+{
+    animation: appear linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 30%;
+
+}
+.projects
+{
+    animation: appear linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 30%;
+
+}
+.contact
+{
+    animation: appear linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 30%;
+
+}
+
+
+
+
+
